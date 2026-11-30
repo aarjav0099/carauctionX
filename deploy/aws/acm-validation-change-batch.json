@@ -1,0 +1,23 @@
+{
+  "Comment": "Validate the CarAuction X HTTPS certificate",
+  "Changes": [
+    {
+      "Action": "UPSERT",
+      "ResourceRecordSet": {
+        "Name": "_ba2045d9297ebf702d101c151f667820.carauctionx.in.",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [{"Value": "_4d7ee89f7b40965364beecca94055fe5.wzccmgtwzk.acm-validations.aws."}]
+      }
+    },
+    {
+      "Action": "UPSERT",
+      "ResourceRecordSet": {
+        "Name": "_61c68e5abb49b3b84973a2ae563e99dc.www.carauctionx.in.",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [{"Value": "_6299817f665c22a864e8ea13601b7915.wzccmgtwzk.acm-validations.aws."}]
+      }
+    }
+  ]
+}

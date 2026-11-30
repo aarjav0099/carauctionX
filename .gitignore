@@ -1,0 +1,8 @@
+node_modules
+frontend/dist/
+data/db.json
+data/db.json.tmp
+data/uploads
+.env
+.env.*
+!.env.example
