@@ -5,4 +5,3 @@ data/db.json.tmp
 data/uploads
 .env
 .env.*
-!.env.example
